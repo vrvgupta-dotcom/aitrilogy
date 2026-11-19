@@ -157,6 +157,11 @@ img{max-width:100%;display:block;}
 .book-quote{font-style:italic;color:var(--ivory-dim);font-size:18px;line-height:1.7;margin:0 0 20px;}
 .book-themes{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px;}
 .theme-tag{font-family:var(--display);font-size:11px;letter-spacing:1.5px;color:var(--deep-gold);border:1px solid rgba(155,106,19,0.5);padding:7px 14px;}
+.book-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+
+/* GET IT ON KINDLE — disabled until the KDP/Amazon URL is available (see TODO comments in the HTML) */
+.btn-kindle[disabled]{opacity:.4;cursor:not-allowed;}
+.btn-kindle[disabled]:hover{opacity:.4;}
 
 .progression{display:flex;justify-content:center;gap:18px;margin-top:60px;flex-wrap:wrap;}
 .progression-step{font-family:var(--display);font-size:12px;letter-spacing:1.5px;color:var(--ivory-mute);text-align:center;}
@@ -185,6 +190,9 @@ img{max-width:100%;display:block;}
 .footer-inner{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;}
 .footer-brand .name{font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:2px;color:var(--ivory);}
 .footer-brand .author{font-family:var(--display);font-size:12px;letter-spacing:2px;color:var(--grey);margin-top:8px;}
+.footer-brand .footer-email{margin-top:10px;}
+.footer-brand .footer-email a{font-family:var(--display);font-size:12px;letter-spacing:1px;color:var(--ivory-mute);}
+.footer-brand .footer-email a:hover{color:var(--gold);}
 .footer-links{display:flex;gap:28px;flex-wrap:wrap;}
 .footer-links a{font-size:13px;color:var(--ivory-mute);}
 .footer-social{display:flex;gap:20px;flex-wrap:wrap;}
